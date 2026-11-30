@@ -2,6 +2,29 @@
  "schema": 1,
  "items": [
   {
+   "id": "evms_open:2026-11-30",
+   "kind": "evms_open",
+   "key": "2026-11-30",
+   "sent_at": "2026-11-30T08:25:55+00:00",
+   "text": {
+    "ro": {
+     "title": "eVMS: subscriere deschisă",
+     "body": "Până pe 14.12.2026. 1 an 9,05% · 2 ani 9,10% · 3 ani 9,15% · 4 ani 9,20%",
+     "detail": ""
+    },
+    "ru": {
+     "title": "eVMS: открыта подписка",
+     "body": "До 14.12.2026. 1 год 9,05% · 2 года 9,10% · 3 года 9,15% · 4 года 9,20%",
+     "detail": ""
+    },
+    "en": {
+     "title": "eVMS: subscription open",
+     "body": "Until 14.12.2026. 1 year 9.05% · 2 years 9.10% · 3 years 9.15% · 4 years 9.20%",
+     "detail": ""
+    }
+   }
+  },
+  {
    "id": "launch:2026-12-01",
    "kind": "launch",
    "key": "2026-12-01",
