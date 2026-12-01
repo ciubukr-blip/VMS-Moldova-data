@@ -2,6 +2,52 @@
  "schema": 1,
  "items": [
   {
+   "id": "results:2026-12-01",
+   "kind": "results",
+   "key": "2026-12-01",
+   "sent_at": "2026-12-01T14:54:54+00:00",
+   "text": {
+    "ro": {
+     "title": "Rezultatele licitației din 01.12.2026",
+     "body": "Rata maximă: 91 zile 5,28% · 182 zile 15,00% · 364 zile 15,30%",
+     "detail": "BT 91 zile: min 5,28% · medie 5,28% · max 5,28%\nBT 182 zile: min 12,01% · medie 13,94% · max 15,00%\nBT 364 zile: min 12,51% · medie 14,97% · max 15,30%"
+    },
+    "ru": {
+     "title": "Результаты аукциона 01.12.2026",
+     "body": "Максимальная ставка: 91 дн. 5,28% · 182 дн. 15,00% · 364 дн. 15,30%",
+     "detail": "КО 91 дн.: мин 5,28% · средн. 5,28% · макс 5,28%\nКО 182 дн.: мин 12,01% · средн. 13,94% · макс 15,00%\nКО 364 дн.: мин 12,51% · средн. 14,97% · макс 15,30%"
+    },
+    "en": {
+     "title": "Auction results of 01.12.2026",
+     "body": "Maximum rate: 91 days 5.28% · 182 days 15.00% · 364 days 15.30%",
+     "detail": "T-Bills 91 days: min 5.28% · avg 5.28% · max 5.28%\nT-Bills 182 days: min 12.01% · avg 13.94% · max 15.00%\nT-Bills 364 days: min 12.51% · avg 14.97% · max 15.30%"
+    }
+   }
+  },
+  {
+   "id": "evms_results:2026-11-16",
+   "kind": "evms_results",
+   "key": "2026-11-16",
+   "sent_at": "2026-12-01T14:54:54+00:00",
+   "text": {
+    "ro": {
+     "title": "eVMS: rezultatele subscrierii",
+     "body": "16.11.2026 – 30.11.2026: subscris 20,6 din 40,0 mil. lei.",
+     "detail": "1 an: 12,1 mil. lei · 7,85%\n2 ani: 1,7 mil. lei · 7,95%\n3 ani: 1,9 mil. lei · 8,05%\n4 ani: 4,9 mil. lei · 8,25%"
+    },
+    "ru": {
+     "title": "eVMS: результаты подписки",
+     "body": "16.11.2026 – 30.11.2026: подписано 20,6 из 40,0 млн лей.",
+     "detail": "1 год: 12,1 млн лей · 7,85%\n2 года: 1,7 млн лей · 7,95%\n3 года: 1,9 млн лей · 8,05%\n4 года: 4,9 млн лей · 8,25%"
+    },
+    "en": {
+     "title": "eVMS: subscription results",
+     "body": "16.11.2026 – 30.11.2026: 20.6 of MDL 40.0 m subscribed.",
+     "detail": "1 year: 12.1 MDL m · 7.85%\n2 years: 1.7 MDL m · 7.95%\n3 years: 1.9 MDL m · 8.05%\n4 years: 4.9 MDL m · 8.25%"
+    }
+   }
+  },
+  {
    "id": "evms_open:2026-11-30",
    "kind": "evms_open",
    "key": "2026-11-30",
