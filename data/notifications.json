@@ -2,6 +2,29 @@
  "schema": 1,
  "items": [
   {
+   "id": "launch:2026-12-09",
+   "kind": "launch",
+   "key": "2026-12-09",
+   "sent_at": "2026-12-04T14:37:11+00:00",
+   "text": {
+    "ro": {
+     "title": "Licitație VMS anunțată: 09.12.2026",
+     "body": "OS 10 ani. Decontare 11.12.2026.",
+     "detail": "Licitația: 09.12.2026\nOS 10 ani: 30–50 mil. lei"
+    },
+    "ru": {
+     "title": "Объявлен аукцион ГЦБ: 09.12.2026",
+     "body": "ГО 10 лет. Расчёты 11.12.2026.",
+     "detail": "Аукцион: 09.12.2026\nГО 10 лет: 30–50 млн лей"
+    },
+    "en": {
+     "title": "SS auction announced: 09.12.2026",
+     "body": "GB 10 years. Settlement 11.12.2026.",
+     "detail": "Auction: 09.12.2026\nGB 10 years: 30–50 MDL m"
+    }
+   }
+  },
+  {
    "id": "results:2026-12-01",
    "kind": "results",
    "key": "2026-12-01",

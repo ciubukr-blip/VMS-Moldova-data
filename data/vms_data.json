@@ -135,6 +135,15 @@
    "volume": 1800.0,
    "issue_date": "2026-12-03",
    "maturity": "2027-12-02"
+  },
+  {
+   "auction_date": "2026-12-09",
+   "isin": "MD4004002995",
+   "type": "OS",
+   "term_label": "10 ani",
+   "volume": 50.0,
+   "issue_date": "2026-12-11",
+   "maturity": "2036-12-11"
   }
  ],
  "rates": [
@@ -45024,6 +45033,40 @@
    "coupon_dates": [],
    "source": "https://mf.gov.md/sites/default/files/Comunicat%20plasare%20BT-01.12.2026-rom.pdf",
    "volume": 1800.0
+  },
+  {
+   "isin": "MD4004002995",
+   "type": "OS",
+   "term_label": "10 ani",
+   "term_days": 3653,
+   "auction_date": "2026-12-09",
+   "issue_date": "2026-12-11",
+   "maturity": "2036-12-11",
+   "coupon_rate": 9.5,
+   "coupon_dates": [
+    "2027-06-11",
+    "2027-12-11",
+    "2028-06-11",
+    "2028-12-11",
+    "2029-06-11",
+    "2029-12-11",
+    "2030-06-11",
+    "2030-12-11",
+    "2031-06-11",
+    "2031-12-11",
+    "2032-06-11",
+    "2032-12-11",
+    "2033-06-11",
+    "2033-12-11",
+    "2034-06-11",
+    "2034-12-11",
+    "2035-06-11",
+    "2035-12-11",
+    "2036-06-11",
+    "2036-12-11"
+   ],
+   "source": "https://www.mf.gov.md/sites/default/files/Comunicat%20plasare%20OS-09.12.2026-rom.pdf",
+   "volume": 50.0
   }
  ],
  "auctions": [
@@ -86721,5 +86764,5 @@
    }
   ]
  },
- "generated_at": "2026-12-04T08:09:04+00:00"
+ "generated_at": "2026-12-04T14:37:11+00:00"
 }
