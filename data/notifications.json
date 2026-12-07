@@ -2,6 +2,29 @@
  "schema": 1,
  "items": [
   {
+   "id": "launch:2026-12-15",
+   "kind": "launch",
+   "key": "2026-12-15",
+   "sent_at": "2026-12-07T15:23:52+00:00",
+   "text": {
+    "ro": {
+     "title": "Licitație VMS anunțată: 15.12.2026",
+     "body": "BT 91, 182, 364 zile. Decontare 17.12.2026.",
+     "detail": "Licitația: 15.12.2026\nBT 91 zile: 30–60 mil. lei\nBT 182 zile: 1200–1400 mil. lei\nBT 364 zile: 1400–1800 mil. lei"
+    },
+    "ru": {
+     "title": "Объявлен аукцион ГЦБ: 15.12.2026",
+     "body": "КО 91, 182, 364 дн. Расчёты 17.12.2026.",
+     "detail": "Аукцион: 15.12.2026\nКО 91 дн.: 30–60 млн лей\nКО 182 дн.: 1200–1400 млн лей\nКО 364 дн.: 1400–1800 млн лей"
+    },
+    "en": {
+     "title": "SS auction announced: 15.12.2026",
+     "body": "T-Bills 91, 182, 364 days. Settlement 17.12.2026.",
+     "detail": "Auction: 15.12.2026\nT-Bills 91 days: 30–60 MDL m\nT-Bills 182 days: 1200–1400 MDL m\nT-Bills 364 days: 1400–1800 MDL m"
+    }
+   }
+  },
+  {
    "id": "launch:2026-12-09",
    "kind": "launch",
    "key": "2026-12-09",

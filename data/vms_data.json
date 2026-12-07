@@ -126,6 +126,33 @@
    "volume": 50.0,
    "issue_date": "2026-12-11",
    "maturity": "2036-12-11"
+  },
+  {
+   "auction_date": "2026-12-15",
+   "isin": "MD4003005361",
+   "type": "BT",
+   "term_label": "91 zile",
+   "volume": 50.0,
+   "issue_date": "2026-12-17",
+   "maturity": "2027-03-18"
+  },
+  {
+   "auction_date": "2026-12-15",
+   "isin": "MD4003005379",
+   "type": "BT",
+   "term_label": "182 zile",
+   "volume": 1300.0,
+   "issue_date": "2026-12-17",
+   "maturity": "2027-06-17"
+  },
+  {
+   "auction_date": "2026-12-15",
+   "isin": "MD4003005387",
+   "type": "BT",
+   "term_label": "364 zile",
+   "volume": 1800.0,
+   "issue_date": "2026-12-17",
+   "maturity": "2027-12-16"
   }
  ],
  "rates": [
@@ -45049,6 +45076,45 @@
    ],
    "source": "https://mf.gov.md/sites/default/files/Comunicat%20plasare%20OS-09.12.2026-rom.pdf",
    "volume": 50.0
+  },
+  {
+   "isin": "MD4003005361",
+   "type": "BT",
+   "term_label": "91 zile",
+   "term_days": 91,
+   "auction_date": "2026-12-15",
+   "issue_date": "2026-12-17",
+   "maturity": "2027-03-18",
+   "coupon_rate": null,
+   "coupon_dates": [],
+   "source": "https://mf.gov.md/sites/default/files/Comunicat%20plasare%20BT-15.12.2026-rom.pdf",
+   "volume": 50.0
+  },
+  {
+   "isin": "MD4003005379",
+   "type": "BT",
+   "term_label": "182 zile",
+   "term_days": 182,
+   "auction_date": "2026-12-15",
+   "issue_date": "2026-12-17",
+   "maturity": "2027-06-17",
+   "coupon_rate": null,
+   "coupon_dates": [],
+   "source": "https://mf.gov.md/sites/default/files/Comunicat%20plasare%20BT-15.12.2026-rom.pdf",
+   "volume": 1300.0
+  },
+  {
+   "isin": "MD4003005387",
+   "type": "BT",
+   "term_label": "364 zile",
+   "term_days": 364,
+   "auction_date": "2026-12-15",
+   "issue_date": "2026-12-17",
+   "maturity": "2027-12-16",
+   "coupon_rate": null,
+   "coupon_dates": [],
+   "source": "https://mf.gov.md/sites/default/files/Comunicat%20plasare%20BT-15.12.2026-rom.pdf",
+   "volume": 1800.0
   }
  ],
  "auctions": [
@@ -86746,5 +86812,5 @@
    }
   ]
  },
- "generated_at": "2026-12-07T08:10:28+00:00"
+ "generated_at": "2026-12-07T15:23:52+00:00"
 }
