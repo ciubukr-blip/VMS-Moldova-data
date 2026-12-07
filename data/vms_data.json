@@ -2,24 +2,6 @@
  "schema": 1,
  "placements": [
   {
-   "auction_date": "2026-10-07",
-   "isin": "MD4004002763",
-   "type": "OS",
-   "term_label": "2 ani",
-   "volume": 30.0,
-   "issue_date": "2026-10-09",
-   "maturity": "2028-10-09"
-  },
-  {
-   "auction_date": "2026-10-07",
-   "isin": "MD4004002771",
-   "type": "OS",
-   "term_label": "3 ani",
-   "volume": 30.0,
-   "issue_date": "2026-10-09",
-   "maturity": "2029-10-09"
-  },
-  {
    "auction_date": "2026-10-13",
    "isin": "MD4003005247",
    "type": "BT",
@@ -45065,7 +45047,7 @@
     "2036-06-11",
     "2036-12-11"
    ],
-   "source": "https://www.mf.gov.md/sites/default/files/Comunicat%20plasare%20OS-09.12.2026-rom.pdf",
+   "source": "https://mf.gov.md/sites/default/files/Comunicat%20plasare%20OS-09.12.2026-rom.pdf",
    "volume": 50.0
   }
  ],
@@ -86764,5 +86746,5 @@
    }
   ]
  },
- "generated_at": "2026-12-04T14:37:11+00:00"
+ "generated_at": "2026-12-07T08:10:28+00:00"
 }
