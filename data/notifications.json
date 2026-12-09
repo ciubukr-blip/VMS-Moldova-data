@@ -2,6 +2,29 @@
  "schema": 1,
  "items": [
   {
+   "id": "results:2026-12-09",
+   "kind": "results",
+   "key": "2026-12-09",
+   "sent_at": "2026-12-09T09:58:27+00:00",
+   "text": {
+    "ro": {
+     "title": "Rezultatele licitației din 09.12.2026",
+     "body": "Total 50,0 · solicitat 31,8 · alocat 31,8 mil. lei (64%)",
+     "detail": "OS 10 ani: medie 9,50% · plasat 32 mil. lei"
+    },
+    "ru": {
+     "title": "Результаты аукциона 09.12.2026",
+     "body": "Всего 50,0 · спрос 31,8 · размещено 31,8 млн лей (64%)",
+     "detail": "ГО 10 лет: средн. 9,50% · размещено 32 млн лей"
+    },
+    "en": {
+     "title": "Auction results of 09.12.2026",
+     "body": "Total 50.0 · requested 31.8 · allotted 31.8 MDL m (64%)",
+     "detail": "GB 10 years: avg 9.50% · placed 32 MDL m"
+    }
+   }
+  },
+  {
    "id": "launch:2026-12-15",
    "kind": "launch",
    "key": "2026-12-15",

@@ -84384,6 +84384,19 @@
    "placed_nominal": 1096919.3,
    "unit": "mii lei",
    "placed_price": 954476.5
+  },
+  {
+   "auction_date": "2026-12-09",
+   "isin": "MD4004002995",
+   "type": "OS",
+   "term_label": "10 ani",
+   "rate_avg": 9.5,
+   "settlement_date": "2026-12-11",
+   "maturity": "2036-12-11",
+   "announced": 50000.0,
+   "demand": 31795.0,
+   "placed_nominal": 31795.0,
+   "unit": "mii lei"
   }
  ],
  "calendar": [
@@ -86812,5 +86825,5 @@
    }
   ]
  },
- "generated_at": "2026-12-07T15:23:52+00:00"
+ "generated_at": "2026-12-09T09:58:27+00:00"
 }
