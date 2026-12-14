@@ -2,33 +2,6 @@
  "schema": 1,
  "placements": [
   {
-   "auction_date": "2026-10-13",
-   "isin": "MD4003005247",
-   "type": "BT",
-   "term_label": "91 zile",
-   "volume": 50.0,
-   "issue_date": "2026-10-15",
-   "maturity": "2027-01-14"
-  },
-  {
-   "auction_date": "2026-10-13",
-   "isin": "MD4003005254",
-   "type": "BT",
-   "term_label": "182 zile",
-   "volume": 1350.0,
-   "issue_date": "2026-10-15",
-   "maturity": "2027-04-15"
-  },
-  {
-   "auction_date": "2026-10-13",
-   "isin": "MD4003005262",
-   "type": "BT",
-   "term_label": "364 zile",
-   "volume": 1800.0,
-   "issue_date": "2026-10-15",
-   "maturity": "2027-10-14"
-  },
-  {
    "auction_date": "2026-11-03",
    "isin": "MD4003005270",
    "type": "BT",
@@ -86826,5 +86799,5 @@
    }
   ]
  },
- "generated_at": "2026-12-09T12:37:57+00:00"
+ "generated_at": "2026-12-14T08:08:51+00:00"
 }
