@@ -84406,7 +84406,8 @@
    "announced": 50000.0,
    "demand": 59860.4,
    "placed_nominal": 58750.4,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "placed_price": 57986.7
   },
   {
    "auction_date": "2026-12-15",
@@ -84421,7 +84422,8 @@
    "announced": 1300000.0,
    "demand": 2188707.5,
    "placed_nominal": 1349456.8,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "placed_price": 1255977.7
   },
   {
    "auction_date": "2026-12-15",
@@ -84436,7 +84438,8 @@
    "announced": 1800000.0,
    "demand": 2156723.5,
    "placed_nominal": 1572827.7,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "placed_price": 1365535.2
   }
  ],
  "calendar": [
@@ -86941,5 +86944,5 @@
    }
   ]
  },
- "generated_at": "2026-12-15T13:47:48+00:00"
+ "generated_at": "2026-12-15T15:08:13+00:00"
 }
