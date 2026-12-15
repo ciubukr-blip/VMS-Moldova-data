@@ -13477,6 +13477,27 @@
    "max": 15.3,
    "avg": 14.97,
    "min": 12.51
+  },
+  {
+   "date": "2026-12-17",
+   "days": 91,
+   "max": 5.28,
+   "avg": 5.28,
+   "min": 5.24
+  },
+  {
+   "date": "2026-12-17",
+   "days": 182,
+   "max": 15.0,
+   "avg": 14.93,
+   "min": 12.51
+  },
+  {
+   "date": "2026-12-17",
+   "days": 364,
+   "max": 15.3,
+   "avg": 15.22,
+   "min": 12.9
   }
  ],
  "securities": [
@@ -84371,6 +84392,51 @@
    "placed_nominal": 31795.0,
    "unit": "mii lei",
    "placed_price": 40493.8
+  },
+  {
+   "auction_date": "2026-12-15",
+   "isin": "MD4003005361",
+   "type": "BT",
+   "term_label": "91 zile",
+   "rate_min": 5.24,
+   "rate_avg": 5.28,
+   "rate_max": 5.28,
+   "settlement_date": "2026-12-17",
+   "maturity": "2027-03-18",
+   "announced": 50000.0,
+   "demand": 59860.4,
+   "placed_nominal": 58750.4,
+   "unit": "mii lei"
+  },
+  {
+   "auction_date": "2026-12-15",
+   "isin": "MD4003005379",
+   "type": "BT",
+   "term_label": "182 zile",
+   "rate_min": 12.51,
+   "rate_avg": 14.93,
+   "rate_max": 15.0,
+   "settlement_date": "2026-12-17",
+   "maturity": "2027-06-17",
+   "announced": 1300000.0,
+   "demand": 2188707.5,
+   "placed_nominal": 1349456.8,
+   "unit": "mii lei"
+  },
+  {
+   "auction_date": "2026-12-15",
+   "isin": "MD4003005387",
+   "type": "BT",
+   "term_label": "364 zile",
+   "rate_min": 12.9,
+   "rate_avg": 15.22,
+   "rate_max": 15.3,
+   "settlement_date": "2026-12-17",
+   "maturity": "2027-12-16",
+   "announced": 1800000.0,
+   "demand": 2156723.5,
+   "placed_nominal": 1572827.7,
+   "unit": "mii lei"
   }
  ],
  "calendar": [
@@ -86875,5 +86941,5 @@
    }
   ]
  },
- "generated_at": "2026-12-15T08:55:30+00:00"
+ "generated_at": "2026-12-15T13:47:48+00:00"
 }
