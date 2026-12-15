@@ -2,6 +2,29 @@
  "schema": 1,
  "items": [
   {
+   "id": "evms_results:2026-11-30",
+   "kind": "evms_results",
+   "key": "2026-11-30",
+   "sent_at": "2026-12-15T08:55:30+00:00",
+   "text": {
+    "ro": {
+     "title": "eVMS: rezultatele subscrierii",
+     "body": "30.11.2026 – 14.12.2026: subscris 67,4 din 40,0 mil. lei.",
+     "detail": "1 an: 48,7 mil. lei · 9,05%\n2 ani: 5,1 mil. lei · 9,10%\n3 ani: 1,6 mil. lei · 9,15%\n4 ani: 12,0 mil. lei · 9,20%"
+    },
+    "ru": {
+     "title": "eVMS: результаты подписки",
+     "body": "30.11.2026 – 14.12.2026: подписано 67,4 из 40,0 млн лей.",
+     "detail": "1 год: 48,7 млн лей · 9,05%\n2 года: 5,1 млн лей · 9,10%\n3 года: 1,6 млн лей · 9,15%\n4 года: 12,0 млн лей · 9,20%"
+    },
+    "en": {
+     "title": "eVMS: subscription results",
+     "body": "30.11.2026 – 14.12.2026: 67.4 of MDL 40.0 m subscribed.",
+     "detail": "1 year: 48.7 MDL m · 9.05%\n2 years: 5.1 MDL m · 9.10%\n3 years: 1.6 MDL m · 9.15%\n4 years: 12.0 MDL m · 9.20%"
+    }
+   }
+  },
+  {
    "id": "evms_open:2026-12-14",
    "kind": "evms_open",
    "key": "2026-12-14",
