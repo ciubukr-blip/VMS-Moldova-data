@@ -82955,9 +82955,10 @@
    "announced": 50000.0,
    "demand": 47635.1,
    "placed_nominal": 47535.1,
-   "placed_price": 47178.59,
+   "placed_price": 47178.6,
    "participants": 4,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-01-13",
@@ -82972,9 +82973,10 @@
    "announced": 1000000.0,
    "demand": 1528174.5,
    "placed_nominal": 1460420.0,
-   "placed_price": 1394262.97,
+   "placed_price": 1394203.8,
    "participants": 10,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-01-13",
@@ -82989,9 +82991,10 @@
    "announced": 1400000.0,
    "demand": 1552733.2,
    "placed_nominal": 1438073.8,
-   "placed_price": 1313392.8,
+   "placed_price": 1313449.6,
    "participants": 10,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-01-21",
@@ -86571,6 +86574,78 @@
      "2030-06-29",
      "2030-12-29"
     ]
+   },
+   {
+    "isin": "MD4004003043",
+    "term_years": 1,
+    "coupon_rate": 9.05,
+    "nominal": 100,
+    "announced": 20000.0,
+    "open_date": "2026-12-28",
+    "close_date": "2027-01-11",
+    "issue_date": "2027-01-12",
+    "maturity": "2028-01-12",
+    "coupon_dates": [
+     "2027-07-12",
+     "2028-01-12"
+    ]
+   },
+   {
+    "isin": "MD4004003050",
+    "term_years": 2,
+    "coupon_rate": 9.1,
+    "nominal": 100,
+    "announced": 5000.0,
+    "open_date": "2026-12-28",
+    "close_date": "2027-01-11",
+    "issue_date": "2027-01-12",
+    "maturity": "2029-01-12",
+    "coupon_dates": [
+     "2027-07-12",
+     "2028-01-12",
+     "2028-07-12",
+     "2029-01-12"
+    ]
+   },
+   {
+    "isin": "MD4004003068",
+    "term_years": 3,
+    "coupon_rate": 9.15,
+    "nominal": 100,
+    "announced": 5000.0,
+    "open_date": "2026-12-28",
+    "close_date": "2027-01-11",
+    "issue_date": "2027-01-12",
+    "maturity": "2030-01-12",
+    "coupon_dates": [
+     "2027-07-12",
+     "2028-01-12",
+     "2028-07-12",
+     "2029-01-12",
+     "2029-07-12",
+     "2030-01-12"
+    ]
+   },
+   {
+    "isin": "MD4004003076",
+    "term_years": 4,
+    "coupon_rate": 9.2,
+    "nominal": 100,
+    "announced": 10000.0,
+    "open_date": "2026-12-28",
+    "close_date": "2027-01-11",
+    "issue_date": "2027-01-12",
+    "maturity": "2031-01-12",
+    "coupon_dates": [
+     "2027-07-12",
+     "2028-01-12",
+     "2028-07-12",
+     "2029-01-12",
+     "2029-07-12",
+     "2030-01-12",
+     "2030-07-12",
+     "2031-01-12"
+    ]
    }
   ],
   "calendar": [
@@ -86954,5 +87029,5 @@
    }
   ]
  },
- "generated_at": "2026-12-23T15:16:30+00:00"
+ "generated_at": "2026-12-28T11:33:09+00:00"
 }
