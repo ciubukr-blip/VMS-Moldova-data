@@ -86506,13 +86506,14 @@
    {
     "isin": "MD4004003001",
     "term_years": 1,
-    "coupon_rate": 9.05,
-    "nominal": 100,
     "announced": 20000.0,
+    "subscribed": 55132.2,
+    "coupon_rate": 9.05,
+    "maturity": "2027-12-29",
+    "nominal": 100,
     "open_date": "2026-12-14",
     "close_date": "2026-12-28",
     "issue_date": "2026-12-29",
-    "maturity": "2027-12-29",
     "coupon_dates": [
      "2027-06-29",
      "2027-12-29"
@@ -86521,13 +86522,14 @@
    {
     "isin": "MD4004003019",
     "term_years": 2,
-    "coupon_rate": 9.1,
-    "nominal": 100,
     "announced": 5000.0,
+    "subscribed": 6752.5,
+    "coupon_rate": 9.1,
+    "maturity": "2028-12-29",
+    "nominal": 100,
     "open_date": "2026-12-14",
     "close_date": "2026-12-28",
     "issue_date": "2026-12-29",
-    "maturity": "2028-12-29",
     "coupon_dates": [
      "2027-06-29",
      "2027-12-29",
@@ -86538,13 +86540,14 @@
    {
     "isin": "MD4004003027",
     "term_years": 3,
-    "coupon_rate": 9.15,
-    "nominal": 100,
     "announced": 5000.0,
+    "subscribed": 3501.0,
+    "coupon_rate": 9.15,
+    "maturity": "2029-12-29",
+    "nominal": 100,
     "open_date": "2026-12-14",
     "close_date": "2026-12-28",
     "issue_date": "2026-12-29",
-    "maturity": "2029-12-29",
     "coupon_dates": [
      "2027-06-29",
      "2027-12-29",
@@ -86557,13 +86560,14 @@
    {
     "isin": "MD4004003035",
     "term_years": 4,
-    "coupon_rate": 9.2,
-    "nominal": 100,
     "announced": 10000.0,
+    "subscribed": 13961.0,
+    "coupon_rate": 9.2,
+    "maturity": "2030-12-29",
+    "nominal": 100,
     "open_date": "2026-12-14",
     "close_date": "2026-12-28",
     "issue_date": "2026-12-29",
-    "maturity": "2030-12-29",
     "coupon_dates": [
      "2027-06-29",
      "2027-12-29",
@@ -87029,5 +87033,5 @@
    }
   ]
  },
- "generated_at": "2026-12-28T11:33:09+00:00"
+ "generated_at": "2026-12-29T13:37:54+00:00"
 }
