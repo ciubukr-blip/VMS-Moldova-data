@@ -84651,6 +84651,282 @@
      "source": "https://mf.gov.md/sites/default/files/trimestrul%20IV-2026%20web-rom.pdf"
     }
    ]
+  },
+  {
+   "quarter": "2027-Q1",
+   "source_url": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf",
+   "entries": [
+    {
+     "quarter": "2027-Q1",
+     "auction_date": "2027-01-12",
+     "settlement_date": "2027-01-14",
+     "type": "BT",
+     "term": "91 zile",
+     "volume": "40-60",
+     "maturity": "2027-04-15",
+     "source": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf"
+    },
+    {
+     "quarter": "2027-Q1",
+     "auction_date": "2027-01-12",
+     "settlement_date": "2027-01-14",
+     "type": "BT",
+     "term": "182 zile",
+     "volume": "900-1000",
+     "maturity": "2027-07-15",
+     "source": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf"
+    },
+    {
+     "quarter": "2027-Q1",
+     "auction_date": "2027-01-12",
+     "settlement_date": "2027-01-14",
+     "type": "BT",
+     "term": "364 zile",
+     "volume": "1500-1700",
+     "maturity": "2028-01-13",
+     "source": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf"
+    },
+    {
+     "quarter": "2027-Q1",
+     "auction_date": "2027-01-20",
+     "settlement_date": "2027-01-22",
+     "type": "OS",
+     "term": "2 ani",
+     "volume": "25-40",
+     "maturity": "2029-01-22",
+     "source": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf"
+    },
+    {
+     "quarter": "2027-Q1",
+     "auction_date": "2027-01-20",
+     "settlement_date": "2027-01-22",
+     "type": "OS",
+     "term": "7 ani",
+     "volume": "25-40",
+     "maturity": "2034-01-22",
+     "source": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf"
+    },
+    {
+     "quarter": "2027-Q1",
+     "auction_date": "2027-01-26",
+     "settlement_date": "2027-01-28",
+     "type": "BT",
+     "term": "91 zile",
+     "volume": "40-60",
+     "maturity": "2027-04-29",
+     "source": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf"
+    },
+    {
+     "quarter": "2027-Q1",
+     "auction_date": "2027-01-26",
+     "settlement_date": "2027-01-28",
+     "type": "BT",
+     "term": "182 zile",
+     "volume": "900-1000",
+     "maturity": "2027-07-29",
+     "source": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf"
+    },
+    {
+     "quarter": "2027-Q1",
+     "auction_date": "2027-01-26",
+     "settlement_date": "2027-01-28",
+     "type": "BT",
+     "term": "364 zile",
+     "volume": "1500-1700",
+     "maturity": "2028-01-27",
+     "source": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf"
+    },
+    {
+     "quarter": "2027-Q1",
+     "auction_date": "2027-02-02",
+     "settlement_date": "2027-02-04",
+     "type": "BT",
+     "term": "91 zile",
+     "volume": "40-60",
+     "maturity": "2027-05-06",
+     "source": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf"
+    },
+    {
+     "quarter": "2027-Q1",
+     "auction_date": "2027-02-02",
+     "settlement_date": "2027-02-04",
+     "type": "BT",
+     "term": "182 zile",
+     "volume": "900-1000",
+     "maturity": "2027-08-05",
+     "source": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf"
+    },
+    {
+     "quarter": "2027-Q1",
+     "auction_date": "2027-02-02",
+     "settlement_date": "2027-02-04",
+     "type": "BT",
+     "term": "364 zile",
+     "volume": "1500-1700",
+     "maturity": "2028-02-03",
+     "source": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf"
+    },
+    {
+     "quarter": "2027-Q1",
+     "auction_date": "2027-02-10",
+     "settlement_date": "2027-02-12",
+     "type": "OS",
+     "term": "3 ani",
+     "volume": "25-40",
+     "maturity": "2030-02-12",
+     "source": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf"
+    },
+    {
+     "quarter": "2027-Q1",
+     "auction_date": "2027-02-10",
+     "settlement_date": "2027-02-12",
+     "type": "OS",
+     "term": "10 ani",
+     "volume": "25-40",
+     "maturity": "2037-02-12",
+     "source": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf"
+    },
+    {
+     "quarter": "2027-Q1",
+     "auction_date": "2027-02-16",
+     "settlement_date": "2027-02-18",
+     "type": "BT",
+     "term": "91 zile",
+     "volume": "40-60",
+     "maturity": "2027-05-20",
+     "source": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf"
+    },
+    {
+     "quarter": "2027-Q1",
+     "auction_date": "2027-02-16",
+     "settlement_date": "2027-02-18",
+     "type": "BT",
+     "term": "182 zile",
+     "volume": "900-1000",
+     "maturity": "2027-08-19",
+     "source": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf"
+    },
+    {
+     "quarter": "2027-Q1",
+     "auction_date": "2027-02-16",
+     "settlement_date": "2027-02-18",
+     "type": "BT",
+     "term": "364 zile",
+     "volume": "1500-1700",
+     "maturity": "2028-02-17",
+     "source": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf"
+    },
+    {
+     "quarter": "2027-Q1",
+     "auction_date": "2027-03-02",
+     "settlement_date": "2027-03-04",
+     "type": "BT",
+     "term": "91 zile",
+     "volume": "40-60",
+     "maturity": "2027-06-03",
+     "source": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf"
+    },
+    {
+     "quarter": "2027-Q1",
+     "auction_date": "2027-03-02",
+     "settlement_date": "2027-03-04",
+     "type": "BT",
+     "term": "182 zile",
+     "volume": "900-1000",
+     "maturity": "2027-09-02",
+     "source": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf"
+    },
+    {
+     "quarter": "2027-Q1",
+     "auction_date": "2027-03-02",
+     "settlement_date": "2027-03-04",
+     "type": "BT",
+     "term": "364 zile",
+     "volume": "1500-1700",
+     "maturity": "2028-03-02",
+     "source": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf"
+    },
+    {
+     "quarter": "2027-Q1",
+     "auction_date": "2027-03-10",
+     "settlement_date": "2027-03-12",
+     "type": "OS",
+     "term": "2 ani",
+     "volume": "25-40",
+     "maturity": "2029-03-12",
+     "source": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf"
+    },
+    {
+     "quarter": "2027-Q1",
+     "auction_date": "2027-03-10",
+     "settlement_date": "2027-03-12",
+     "type": "OS",
+     "term": "7 ani",
+     "volume": "25-40",
+     "maturity": "2034-03-12",
+     "source": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf"
+    },
+    {
+     "quarter": "2027-Q1",
+     "auction_date": "2027-03-16",
+     "settlement_date": "2027-03-18",
+     "type": "BT",
+     "term": "91 zile",
+     "volume": "40-60",
+     "maturity": "2027-06-17",
+     "source": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf"
+    },
+    {
+     "quarter": "2027-Q1",
+     "auction_date": "2027-03-16",
+     "settlement_date": "2027-03-18",
+     "type": "BT",
+     "term": "182 zile",
+     "volume": "900-1000",
+     "maturity": "2027-09-16",
+     "source": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf"
+    },
+    {
+     "quarter": "2027-Q1",
+     "auction_date": "2027-03-16",
+     "settlement_date": "2027-03-18",
+     "type": "BT",
+     "term": "364 zile",
+     "volume": "1500-1700",
+     "maturity": "2028-03-16",
+     "source": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf"
+    },
+    {
+     "quarter": "2027-Q1",
+     "auction_date": "2027-03-30",
+     "settlement_date": "2027-04-01",
+     "type": "BT",
+     "term": "91 zile",
+     "volume": "40-60",
+     "maturity": "2027-07-01",
+     "source": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf"
+    },
+    {
+     "quarter": "2027-Q1",
+     "auction_date": "2027-03-30",
+     "settlement_date": "2027-04-01",
+     "type": "BT",
+     "term": "182 zile",
+     "volume": "900-1000",
+     "maturity": "2027-09-30",
+     "source": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf"
+    },
+    {
+     "quarter": "2027-Q1",
+     "auction_date": "2027-03-30",
+     "settlement_date": "2027-04-01",
+     "type": "BT",
+     "term": "364 zile",
+     "volume": "1500-1700",
+     "maturity": "2028-03-30",
+     "source": "https://mf.gov.md/sites/default/files/trimestrul%20I-2027%20web-rom.pdf"
+    }
+   ]
   }
  ],
  "evms": {
@@ -87033,5 +87309,5 @@
    }
   ]
  },
- "generated_at": "2026-12-29T13:37:54+00:00"
+ "generated_at": "2026-12-30T15:13:18+00:00"
 }
