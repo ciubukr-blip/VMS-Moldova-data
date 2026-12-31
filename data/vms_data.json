@@ -126,6 +126,27 @@
    "volume": 1800.0,
    "issue_date": "2026-12-17",
    "maturity": "2027-12-16"
+  },
+  {
+   "auction_date": "2027-01-12",
+   "isin": "MD4003005395",
+   "type": "BT",
+   "term_label": "91 zile",
+   "volume": 50.0
+  },
+  {
+   "auction_date": "2027-01-12",
+   "isin": "MD4003005403",
+   "type": "BT",
+   "term_label": "182 zile",
+   "volume": 900.0
+  },
+  {
+   "auction_date": "2027-01-12",
+   "isin": "MD4003005411",
+   "type": "BT",
+   "term_label": "364 zile",
+   "volume": 1500.0
   }
  ],
  "rates": [
@@ -83218,7 +83239,8 @@
    "placed_nominal": 39659.6,
    "placed_price": 39362.2,
    "participants": 4,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-03-03",
@@ -83235,7 +83257,8 @@
    "placed_nominal": 1334314.2,
    "placed_price": 1273778.4,
    "participants": 9,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-03-03",
@@ -83252,7 +83275,8 @@
    "placed_nominal": 853051.9,
    "placed_price": 778969.2,
    "participants": 10,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-03-11",
@@ -83270,7 +83294,8 @@
    "price_avg": 100.0,
    "price_max": 100.0,
    "participants": 2,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-03-17",
@@ -83287,7 +83312,8 @@
    "placed_nominal": 81908.1,
    "placed_price": 81293.8,
    "participants": 4,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-03-17",
@@ -83304,7 +83330,8 @@
    "placed_nominal": 1383189.3,
    "placed_price": 1320440.5,
    "participants": 9,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-03-17",
@@ -83321,7 +83348,8 @@
    "placed_nominal": 991447.5,
    "placed_price": 905310.6,
    "participants": 9,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-03-31",
@@ -83338,7 +83366,8 @@
    "placed_nominal": 14885.8,
    "placed_price": 14774.2,
    "participants": 4,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-03-31",
@@ -83355,7 +83384,8 @@
    "placed_nominal": 1311613.4,
    "placed_price": 1252105.0,
    "participants": 8,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-03-31",
@@ -83372,7 +83402,8 @@
    "placed_nominal": 835781.8,
    "placed_price": 763182.5,
    "participants": 8,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-04-08",
@@ -83390,7 +83421,8 @@
    "price_avg": 100.0,
    "price_max": 100.0,
    "participants": 3,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-04-08",
@@ -83408,7 +83440,8 @@
    "price_avg": 100.0,
    "price_max": 100.0,
    "participants": 2,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-04-14",
@@ -83425,7 +83458,8 @@
    "placed_nominal": 31521.6,
    "placed_price": 31285.2,
    "participants": 4,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-04-14",
@@ -83442,7 +83476,8 @@
    "placed_nominal": 1609417.6,
    "placed_price": 1536354.2,
    "participants": 8,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-04-14",
@@ -83459,7 +83494,8 @@
    "placed_nominal": 1205803.9,
    "placed_price": 1101035.0,
    "participants": 7,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-05-05",
@@ -83476,7 +83512,8 @@
    "placed_nominal": 47742.5,
    "placed_price": 47384.4,
    "participants": 5,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-05-05",
@@ -83493,7 +83530,8 @@
    "placed_nominal": 1937167.4,
    "placed_price": 1849233.9,
    "participants": 8,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-05-05",
@@ -83510,7 +83548,8 @@
    "placed_nominal": 1544581.5,
    "placed_price": 1410394.8,
    "participants": 8,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-05-13",
@@ -83528,7 +83567,8 @@
    "price_avg": 100.0,
    "price_max": 100.0,
    "participants": 4,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-05-19",
@@ -83545,7 +83585,8 @@
    "placed_nominal": 43673.0,
    "placed_price": 43345.5,
    "participants": 5,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-05-19",
@@ -83562,7 +83603,8 @@
    "placed_nominal": 1942709.0,
    "placed_price": 1853261.5,
    "participants": 8,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-05-19",
@@ -83579,7 +83621,8 @@
    "placed_nominal": 1313895.8,
    "placed_price": 1199267.4,
    "participants": 8,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-06-02",
@@ -83596,7 +83639,8 @@
    "placed_nominal": 30795.5,
    "placed_price": 30564.5,
    "participants": 5,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-06-02",
@@ -83613,7 +83657,8 @@
    "placed_nominal": 2119101.5,
    "placed_price": 2019240.6,
    "participants": 7,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-06-02",
@@ -83630,7 +83675,8 @@
    "placed_nominal": 1028728.7,
    "placed_price": 936460.0,
    "participants": 8,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-06-10",
@@ -83648,7 +83694,8 @@
    "price_avg": 100.0,
    "price_max": 100.0,
    "participants": 3,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-06-16",
@@ -83665,7 +83712,8 @@
    "placed_nominal": 38003.3,
    "placed_price": 37718.3,
    "participants": 5,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-06-16",
@@ -83682,7 +83730,8 @@
    "placed_nominal": 1820553.2,
    "placed_price": 1734502.4,
    "participants": 7,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-06-16",
@@ -83699,7 +83748,8 @@
    "placed_nominal": 793553.3,
    "placed_price": 721587.1,
    "participants": 8,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-06-30",
@@ -83716,7 +83766,8 @@
    "placed_nominal": 32612.4,
    "placed_price": 32367.8,
    "participants": 5,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-06-30",
@@ -83733,7 +83784,8 @@
    "placed_nominal": 1126525.1,
    "placed_price": 1075205.5,
    "participants": 7,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-06-30",
@@ -83750,7 +83802,8 @@
    "placed_nominal": 766808.3,
    "placed_price": 696961.4,
    "participants": 7,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-07-08",
@@ -83768,7 +83821,8 @@
    "price_avg": 100.0,
    "price_max": 100.0,
    "participants": 5,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-07-08",
@@ -83786,7 +83840,8 @@
    "price_avg": 100.0,
    "price_max": 100.0,
    "participants": 4,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-07-14",
@@ -83803,7 +83858,8 @@
    "placed_nominal": 54422.4,
    "placed_price": 54014.2,
    "participants": 5,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-07-14",
@@ -83820,7 +83876,8 @@
    "placed_nominal": 1718647.4,
    "placed_price": 1637320.3,
    "participants": 8,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-07-14",
@@ -83837,7 +83894,8 @@
    "placed_nominal": 1120007.4,
    "placed_price": 1017514.7,
    "participants": 8,
-   "unit": "mii lei"
+   "unit": "mii lei",
+   "src": "mf_pdf"
   },
   {
    "auction_date": "2026-08-04",
@@ -87335,5 +87393,5 @@
    }
   ]
  },
- "generated_at": "2026-12-31T08:33:36+00:00"
+ "generated_at": "2026-12-31T11:31:53+00:00"
 }
